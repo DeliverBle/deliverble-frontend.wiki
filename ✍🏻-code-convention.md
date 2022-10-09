@@ -42,7 +42,7 @@
 
   on~~ = {handle~~}
   ```jsx
-  <MyComponent onClick={this.handleClick} />
+  <MyComponent onClick={handleClick} />
   ```
 
 - 좀 더 복잡한 네이밍
@@ -50,8 +50,8 @@
   on특징~~ = {handle특징~~}
   ```jsx
   <MyComponent
-    onAlertClick={this.handleAlertClick}
-    onFormSubmit={this.handleFormSubmit}
+    onAlertClick={handleAlertClick}
+    onFormSubmit={handleFormSubmit}
   />
   ```
 
